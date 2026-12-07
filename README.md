@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://onyx.testnets.gno.land/r/g1r0wh7t0pzgge2j5g0j6plenq9y7xwdr240x4mz/tipjar/v2"><img alt="Live on Onyx testnet" src="https://img.shields.io/badge/live-onyx--1%20testnet-22c55e?style=for-the-badge"></a>
+  <a href="https://onyx.testnets.gno.land/r/g1r0wh7t0pzgge2j5g0j6plenq9y7xwdr240x4mz/tipjar/v2"><img alt="Live on Onyx testnet" src="https://img.shields.io/badge/live-onyx--1_testnet-22c55e?style=for-the-badge"></a>
   <img alt="Gno v1.8.1" src="https://img.shields.io/badge/gno-v1.8.1-6366f1?style=for-the-badge">
-  <img alt="Tests: 5 passing" src="https://img.shields.io/badge/tests-5%20passing-16a34a?style=for-the-badge">
-  <a href="https://dorahacks.io/hackathon/gnome-tavern/detail"><img alt="Gnome Tavern Hackathon" src="https://img.shields.io/badge/Gnome%20Tavern-hackathon-f59e0b?style=for-the-badge"></a>
+  <img alt="Tests: 5 passing" src="https://img.shields.io/badge/tests-5_passing-16a34a?style=for-the-badge">
+  <a href="https://dorahacks.io/hackathon/gnome-tavern/detail"><img alt="Gnome Tavern Hackathon" src="https://img.shields.io/badge/Gnome_Tavern-hackathon-f59e0b?style=for-the-badge"></a>
 </p>
 
 <p align="center">
